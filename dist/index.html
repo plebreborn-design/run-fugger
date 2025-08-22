@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Run FUGGER Run Final Cut</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Run, FUGGER, Run!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+  
+<body>
+  <div id="gameWrap">
+    <canvas id="game"></canvas>
+
+    <!-- HUD -->
+    <div class="hud">
+      <div class="hudRow">
+        <div class="hearts pill" id="hudHearts">❤︎ ❤︎ ❤︎</div>
+        <div class="timer pill" id="hudTimer">00:00</div>
+        <div class="score pill" id="hudScore">😊 0</div>
+      </div>
+    </div>
+    <!-- COMIC OVERLAY -->
+    <div id="comicOverlay" aria-hidden="true">
+      <div class="comicStage" id="comicStage" role="button" aria-label="Tap to advance">
+        <div class="tapHint" aria-hidden="true">
+          <div class="tapFinger">👉</div>
+          <div class="tapText">Tap / Click</div>
+        </div>
+      </div>
+      <button class="btnSkip" id="skipComicBtn" aria-label="Skip intro">Skip ▶</button>
+    </div>
+
+    <!-- START OVERLAY -->
+    <div id="startOverlay" role="dialog" aria-labelledby="gameTitle" aria-describedby="gameSubtitle">
+      <div class="crtOverlay" aria-hidden="true"></div>
+      <div class="scanlines" aria-hidden="true"></div>
+      <div class="arcadeHorizon" aria-hidden="true"></div>
+      <div class="arcadeGrid" aria-hidden="true"></div>
+
+      <!-- Book -->
+      <div id="bookSpot" aria-hidden="true">
+        <div class="bookCaption">Epic lore!</div>
+        <img id="bookIllustration" src="https://i.postimg.cc/zfkXLNj9/896b70a1-3058-4aa7-8719-8f119b354b2c.png" alt="Book illustration"/>
+      </div>
+
+      <div class="panel panel-arcade">
+        <h1 id="gameTitle" class="titleArcade">
+          <span class="titleTop">RUN</span>
+          <span class="titleMid">FUGGER</span>
+          <span class="titleBot">RUN</span><span class="titleBang">!</span>
+        </h1>
+        <p id="gameSubtitle" class="subtitle">Ultra sprinter • Constant smiles • Bag pump action!</p>
+
+        <!-- Center stack under title -->
+        <div class="actionStack">
+          <div class="buttonAnchor">
+            <button class="startButton" id="startBtn" aria-label="Start Game">
+              <img id="startSprite" alt="" aria-hidden="true"/>
+              <div class="startLabel">PRESS START</div>
+              <div class="btnShine" aria-hidden="true"></div>
+            </button>
+
+            <!-- Character -->
+            <div class="characterWrap">
+              <img class="panelCharacter"
+                   src="https://i.postimg.cc/NMwJnqvf/leancharacters.png"
+                   alt="Leaning character"/>
+              <div class="neonBadge">Powered by GUGO</div>
+            </div>
+          </div>
+
+          <!-- Scrolling text -->
+          <div class="creditBar">
+            <span class="creditDot"></span>
+            <span class="creditText">INSERT COIN • PRESS START • JUMP [W / ↑ / Space] • PAUSE [P] • </span>
+            <span class="creditText">INSERT COIN • PRESS START • JUMP [W / ↑ / Space] • PAUSE [P] • </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GAME OVER -->
+    <div id="gameOver">
+      <div class="panel">
+        <h2 id="goTitle">Game Over</h2>
+        <p id="goStats"></p>
+        <button class="btn" id="restartBtn">Play Again</button>
+      </div>
+    </div>
+
+    <!-- Hidden images -->
+    <img id="runnerGif" alt="runner gif" />
+    <img id="coffeeImg" alt="coffee" />
+    <img id="energyImg" alt="energy" />
+    <img id="tentImg" alt="tent" />
+    <img id="fireImg" alt="fire" />
+    <img id="bagImg" alt="bag" />
+    <img id="bird1Img" alt="bird1" />
+    <img id="bird2Img" alt="bird2" />
+    <img id="carImg" alt="car" />
+    <img id="logImg" alt="log" />
+    <img id="vifImg" alt="vif" />
+    <img id="npcImg" alt="npc" />
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
